@@ -1,0 +1,291 @@
+C:\Users\sahar>mongo -port 27017
+'mongo' n’est pas reconnu en tant que commande interne
+ou externe, un programme exécutable ou un fichier de commandes.
+
+C:\Users\sahar>mongod -port 27017
+{"t":{"$date":"2025-10-28T08:39:54.921+01:00"},"s":"I",  "c":"-",        "id":8991200, "ctx":"thread1","msg":"Shuffling initializers","attr":{"seed":2855911753}}
+{"t":{"$date":"2025-10-28T08:39:54.939+01:00"},"s":"I",  "c":"CONTROL",  "id":97374,   "ctx":"thread1","msg":"Automatically disabling TLS 1.0 and TLS 1.1, to force-enable TLS 1.1 specify --sslDisabledProtocols 'TLS1_0'; to force-enable TLS 1.0 specify --sslDisabledProtocols 'none'"}
+{"t":{"$date":"2025-10-28T08:39:55.036+01:00"},"s":"I",  "c":"NETWORK",  "id":4915701, "ctx":"thread1","msg":"Initialized wire specification","attr":{"spec":{"incomingExternalClient":{"minWireVersion":0,"maxWireVersion":27},"incomingInternalClient":{"minWireVersion":0,"maxWireVersion":27},"outgoing":{"minWireVersion":6,"maxWireVersion":27},"isInternalClient":true}}}
+{"t":{"$date":"2025-10-28T08:39:55.039+01:00"},"s":"I",  "c":"CONTROL",  "id":5945603, "ctx":"thread1","msg":"Multi threading initialized"}
+{"t":{"$date":"2025-10-28T08:39:55.040+01:00"},"s":"I",  "c":"CONTROL",  "id":4615611, "ctx":"initandlisten","msg":"MongoDB starting","attr":{"pid":20112,"port":27017,"dbPath":"/data/db","architecture":"64-bit","host":"DEVPR"}}
+{"t":{"$date":"2025-10-28T08:39:55.041+01:00"},"s":"I",  "c":"CONTROL",  "id":23398,   "ctx":"initandlisten","msg":"Target operating system minimum version","attr":{"targetMinOS":"Windows 7/Windows Server 2008 R2"}}
+{"t":{"$date":"2025-10-28T08:39:55.042+01:00"},"s":"I",  "c":"CONTROL",  "id":23403,   "ctx":"initandlisten","msg":"Build Info","attr":{"buildInfo":{"version":"8.2.0","gitVersion":"13e629eeccd63f00d17568fc4c12b7530fa34b54","modules":[],"allocator":"tcmalloc-gperf","environment":{"distmod":"windows"}}}}
+{"t":{"$date":"2025-10-28T08:39:55.044+01:00"},"s":"I",  "c":"CONTROL",  "id":51765,   "ctx":"initandlisten","msg":"Operating System","attr":{"os":{"name":"Microsoft Windows Workstation (build 9200)","version":"6.2 (build 9200)"}}}
+{"t":{"$date":"2025-10-28T08:39:55.045+01:00"},"s":"I",  "c":"CONTROL",  "id":21951,   "ctx":"initandlisten","msg":"Options set by command line","attr":{"options":{"net":{"port":27017}}}}
+{"t":{"$date":"2025-10-28T08:39:55.048+01:00"},"s":"I",  "c":"NETWORK",  "id":4648601, "ctx":"initandlisten","msg":"Implicit TCP FastOpen unavailable. If TCP FastOpen is required, set at least one of the related parameters","attr":{"relatedParameters":["tcpFastOpenServer","tcpFastOpenClient","tcpFastOpenQueueSize"]}}
+{"t":{"$date":"2025-10-28T08:39:55.056+01:00"},"s":"E",  "c":"CONTROL",  "id":20557,   "ctx":"initandlisten","msg":"DBException in initAndListen, terminating","attr":{"error":"DBPathInUse: Unable to create/open the lock file: \\data\\db\\mongod.lock (Le processus ne peut pas acc\ufffdder au fichier car ce fichier est utilis\ufffd par un autre processus.). Ensure the user executing mongod is the owner of the lock file and has the appropriate permissions. Also make sure that another mongod instance is not already running on the \\data\\db directory"}}
+{"t":{"$date":"2025-10-28T08:39:55.058+01:00"},"s":"I",  "c":"REPL",     "id":4784900, "ctx":"initandlisten","msg":"Stepping down the ReplicationCoordinator for shutdown","attr":{"waitTimeMillis":15000}}
+{"t":{"$date":"2025-10-28T08:39:55.065+01:00"},"s":"I",  "c":"REPL",     "id":4794602, "ctx":"initandlisten","msg":"Attempting to enter quiesce mode"}
+{"t":{"$date":"2025-10-28T08:39:55.065+01:00"},"s":"I",  "c":"-",        "id":6371601, "ctx":"initandlisten","msg":"Shutting down the FLE Crud thread pool"}
+{"t":{"$date":"2025-10-28T08:39:55.065+01:00"},"s":"I",  "c":"COMMAND",  "id":4784901, "ctx":"initandlisten","msg":"Shutting down the MirrorMaestro"}
+{"t":{"$date":"2025-10-28T08:39:55.066+01:00"},"s":"I",  "c":"SHARDING", "id":4784902, "ctx":"initandlisten","msg":"Shutting down the WaitForMajorityService"}
+{"t":{"$date":"2025-10-28T08:39:55.066+01:00"},"s":"I",  "c":"NETWORK",  "id":8314100, "ctx":"initandlisten","msg":"Shutdown: Closing listener sockets"}
+{"t":{"$date":"2025-10-28T08:39:55.066+01:00"},"s":"I",  "c":"NETWORK",  "id":4784905, "ctx":"initandlisten","msg":"Shutting down the global connection pool"}
+{"t":{"$date":"2025-10-28T08:39:55.067+01:00"},"s":"I",  "c":"CONTROL",  "id":4784906, "ctx":"initandlisten","msg":"Shutting down the FlowControlTicketholder"}
+{"t":{"$date":"2025-10-28T08:39:55.067+01:00"},"s":"I",  "c":"-",        "id":20520,   "ctx":"initandlisten","msg":"Stopping further Flow Control ticket acquisitions."}
+{"t":{"$date":"2025-10-28T08:39:55.067+01:00"},"s":"I",  "c":"NETWORK",  "id":4784918, "ctx":"initandlisten","msg":"Shutting down the ReplicaSetMonitor"}
+{"t":{"$date":"2025-10-28T08:39:55.068+01:00"},"s":"I",  "c":"SHARDING", "id":9439300, "ctx":"initandlisten","msg":"Shutting down the filtering metadata cache"}
+{"t":{"$date":"2025-10-28T08:39:55.068+01:00"},"s":"I",  "c":"NETWORK",  "id":20562,   "ctx":"initandlisten","msg":"Shutdown: Closing open transport sessions"}
+{"t":{"$date":"2025-10-28T08:39:55.068+01:00"},"s":"I",  "c":"NETWORK",  "id":4784923, "ctx":"initandlisten","msg":"Shutting down the ASIO transport SessionManager"}
+{"t":{"$date":"2025-10-28T08:39:55.068+01:00"},"s":"I",  "c":"CONTROL",  "id":4784928, "ctx":"initandlisten","msg":"Shutting down the TTL monitor"}
+{"t":{"$date":"2025-10-28T08:39:55.069+01:00"},"s":"I",  "c":"CONTROL",  "id":4784929, "ctx":"initandlisten","msg":"Acquiring the global lock for shutdown"}
+{"t":{"$date":"2025-10-28T08:39:55.069+01:00"},"s":"I",  "c":"-",        "id":4784931, "ctx":"initandlisten","msg":"Dropping the scope cache for shutdown"}
+{"t":{"$date":"2025-10-28T08:39:55.069+01:00"},"s":"I",  "c":"CONTROL",  "id":20565,   "ctx":"initandlisten","msg":"Now exiting"}
+{"t":{"$date":"2025-10-28T08:39:55.070+01:00"},"s":"I",  "c":"CONTROL",  "id":8423404, "ctx":"initandlisten","msg":"mongod shutdown complete","attr":{"Summary of time elapsed":{"Statistics":{"enterTerminalShutdownMillis":0,"stepDownReplCoordMillis":7,"quiesceModeMillis":0,"stopFLECrudMillis":0,"shutDownMirrorMaestroMillis":0,"shutDownWaitForMajorityServiceMillis":1,"shutDownGlobalConnectionPoolMillis":0,"shutDownSearchTaskExecutorsMillis":0,"shutDownFlowControlTicketHolderMillis":1,"shutDownReplicaSetMonitorMillis":0,"shutDownTransportLayerMillis":0,"shutDownTTLMonitorMillis":0,"shutDownExpiredDocumentRemoverMillis":0,"shutDownOplogCapMaintainerMillis":0,"shutDownOtelMetricsMillis":0,"shutDownFTDCMillis":0,"shutDownOCSPMillis":0,"shutdownTaskTotalMillis":13}}}}
+{"t":{"$date":"2025-10-28T08:39:55.070+01:00"},"s":"I",  "c":"CONTROL",  "id":23138,   "ctx":"initandlisten","msg":"Shutting down","attr":{"exitCode":100}}
+
+C:\Users\sahar>rs.initiate();
+'rs.initiate' n’est pas reconnu en tant que commande interne
+ou externe, un programme exécutable ou un fichier de commandes.
+
+C:\Users\sahar>rs.initiate()
+'rs.initiate' n’est pas reconnu en tant que commande interne
+ou externe, un programme exécutable ou un fichier de commandes.
+
+C:\Users\sahar>rs.initiate();
+'rs.initiate' n’est pas reconnu en tant que commande interne
+ou externe, un programme exécutable ou un fichier de commandes.
+
+C:\Users\sahar>mongosh --port 27017
+Current Mongosh Log ID: 690074370ef22d9094cebea3
+Connecting to:          mongodb://127.0.0.1:27017/?directConnection=true&serverSelectionTimeoutMS=2000&appName=mongosh+2.5.8
+Using MongoDB:          8.2.0
+Using Mongosh:          2.5.8
+
+For mongosh info see: https://www.mongodb.com/docs/mongodb-shell/
+
+------
+   The server generated these startup warnings when booting
+   2025-10-23T11:21:19.245+01:00: Access control is not enabled for the database. Read and write access to data and configuration is unrestricted
+------
+
+test> rs.initiate();
+MongoServerError[NoReplicationEnabled]: This node was not started with replication enabled.
+test>
+(To exit, press Ctrl+C again or Ctrl+D or type .exit)
+test>
+
+C:\Users\sahar>mongosh --port 27018
+Current Mongosh Log ID: 6900748f870f7be7d8cebea3
+Connecting to:          mongodb://127.0.0.1:27018/?directConnection=true&serverSelectionTimeoutMS=2000&appName=mongosh+2.5.8
+Using MongoDB:          8.2.0
+Using Mongosh:          2.5.8
+
+For mongosh info see: https://www.mongodb.com/docs/mongodb-shell/
+
+------
+   The server generated these startup warnings when booting
+   2025-10-28T08:38:46.284+01:00: Access control is not enabled for the database. Read and write access to data and configuration is unrestricted
+   2025-10-28T08:38:46.285+01:00: This server is bound to localhost. Remote systems will be unable to connect to this server. Start the server with --bind_ip <address> to specify which IP addresses it should serve responses from, or with --bind_ip_all to bind to all interfaces. If this behavior is desired, start the server with --bind_ip 127.0.0.1 to disable this warning
+------
+
+test> rs.initiate()
+{
+  info2: 'no configuration specified. Using a default configuration for the set',
+  me: 'localhost:27018',
+  ok: 1,
+  '$clusterTime': {
+    clusterTime: Timestamp({ t: 1761637546, i: 1 }),
+    signature: {
+      hash: Binary.createFromBase64('AAAAAAAAAAAAAAAAAAAAAAAAAAA=', 0),
+      keyId: Long('0')
+    }
+  },
+  operationTime: Timestamp({ t: 1761637546, i: 1 })
+}
+RS1 [direct: secondary] test>
+
+C:\Users\sahar>mongosh --port 27019
+Current Mongosh Log ID: 690074f511990b01e7cebea3
+Connecting to:          mongodb://127.0.0.1:27019/?directConnection=true&serverSelectionTimeoutMS=2000&appName=mongosh+2.5.8
+Using MongoDB:          8.2.0
+Using Mongosh:          2.5.8
+
+For mongosh info see: https://www.mongodb.com/docs/mongodb-shell/
+
+------
+   The server generated these startup warnings when booting
+   2025-10-28T08:39:11.972+01:00: Access control is not enabled for the database. Read and write access to data and configuration is unrestricted
+   2025-10-28T08:39:11.973+01:00: This server is bound to localhost. Remote systems will be unable to connect to this server. Start the server with --bind_ip <address> to specify which IP addresses it should serve responses from, or with --bind_ip_all to bind to all interfaces. If this behavior is desired, start the server with --bind_ip 127.0.0.1 to disable this warning
+------
+
+RS1 [direct: primary] test> use Restaurants ;
+switched to db Restaurants
+RS1 [direct: primary] Restaurants> db.restaurant.count();
+DeprecationWarning: Collection.count() is deprecated. Use countDocuments or estimatedDocumentCount.
+0
+RS1 [direct: primary] Restaurants> show collections
+
+RS1 [direct: primary] Restaurants> show collections();
+MongoshInvalidInputError: [COMMON-10001] 'collections()' is not a valid argument for "show".
+RS1 [direct: primary] Restaurants> show Collections
+MongoshInvalidInputError: [COMMON-10001] 'Collections' is not a valid argument for "show".
+RS1 [direct: primary] Restaurants>
+
+RS1 [direct: primary] Restaurants> show collections
+
+RS1 [direct: primary] Restaurants> rs.add(“localhost:27018”);
+Uncaught:
+SyntaxError: Unexpected character '“'. (1:7)
+
+> 1 | rs.add(“localhost:27018”);
+    |        ^
+  2 |
+
+RS1 [direct: primary] Restaurants> rs.add("localhost:27018");
+{
+  ok: 1,
+  '$clusterTime': {
+    clusterTime: Timestamp({ t: 1761638067, i: 2 }),
+    signature: {
+      hash: Binary.createFromBase64('AAAAAAAAAAAAAAAAAAAAAAAAAAA=', 0),
+      keyId: Long('0')
+    }
+  },
+  operationTime: Timestamp({ t: 1761638067, i: 2 })
+}
+RS1 [direct: primary] Restaurants> rs.add("localhost27019");
+MongoServerError[NewReplicaSetConfigurationIncompatible]: Either all host names in a replica set configuration must be localhost references, or none must be; found 2 out of 3
+RS1 [direct: primary] Restaurants> rs.add("localhost:27019");
+MongoServerError[NewReplicaSetConfigurationIncompatible]: Found two member configurations with same host field, members.0.host == members.2.host == localhost:27019
+RS1 [direct: primary] Restaurants>  rs.add("localhost:27019");
+MongoServerError[NewReplicaSetConfigurationIncompatible]: Found two member configurations with same host field, members.0.host == members.2.host == localhost:27019
+RS1 [direct: primary] Restaurants>  rs.add("localhost:27020");
+{
+  ok: 1,
+  '$clusterTime': {
+    clusterTime: Timestamp({ t: 1761638212, i: 1 }),
+    signature: {
+      hash: Binary.createFromBase64('AAAAAAAAAAAAAAAAAAAAAAAAAAA=', 0),
+      keyId: Long('0')
+    }
+  },
+  operationTime: Timestamp({ t: 1761638212, i: 1 })
+}
+RS1 [direct: primary] Restaurants> rs.conf();
+{
+  _id: 'RS1',
+  version: 4,
+  term: 2,
+  members: [
+    {
+      _id: 0,
+      host: 'localhost:27019',
+      arbiterOnly: false,
+      buildIndexes: true,
+      hidden: false,
+      priority: 1,
+      tags: {},
+      secondaryDelaySecs: Long('0'),
+      votes: 1
+    },
+    {
+      _id: 1,
+      host: 'localhost:27018',
+      arbiterOnly: false,
+      buildIndexes: true,
+      hidden: false,
+      priority: 1,
+      tags: {},
+      secondaryDelaySecs: Long('0'),
+      votes: 1
+    },
+    {
+      _id: 2,
+      host: 'localhost:27020',
+      arbiterOnly: false,
+      buildIndexes: true,
+      hidden: false,
+      priority: 1,
+      tags: {},
+      secondaryDelaySecs: Long('0'),
+      votes: 1
+    }
+  ],
+  protocolVersion: Long('1'),
+  writeConcernMajorityJournalDefault: true,
+  settings: {
+    chainingAllowed: true,
+    heartbeatIntervalMillis: 2000,
+    heartbeatTimeoutSecs: 10,
+    electionTimeoutMillis: 10000,
+    catchUpTimeoutMillis: -1,
+    catchUpTakeoverDelayMillis: 30000,
+    getLastErrorModes: {},
+    getLastErrorDefaults: { w: 1, wtimeout: 0 },
+    replicaSetId: ObjectId('68ee271de2f8357dce922beb')
+  }
+}
+RS1 [direct: primary] Restaurants> mongod -replSet RS1 -dbpath /data/arb -port 30000
+Uncaught:
+SyntaxError: Missing semicolon. (1:15)
+
+> 1 | mongod -replSet RS1 -dbpath /data/arb -port 30000
+    |                ^
+  2 |
+
+RS1 [direct: primary] Restaurants> rs.addArb("localhost:30000");
+MongoServerError[NewReplicaSetConfigurationIncompatible]: Reconfig attempted to install a config that would change the implicit default write concern. Use the setDefaultRWConcern command to set a cluster-wide write concern and try the reconfig again.
+RS1 [direct: primary] Restaurants> db.adminCommand({
+... setDefaultRWConcern: 1,
+... defaultWriteConcern: { w: "majority" }
+... })
+{
+  defaultReadConcern: { level: 'local' },
+  defaultWriteConcern: { w: 'majority', wtimeout: 0 },
+  updateOpTime: Timestamp({ t: 1761638474, i: 1 }),
+  updateWallClockTime: ISODate('2025-10-28T08:01:17.282Z'),
+  defaultWriteConcernSource: 'global',
+  defaultReadConcernSource: 'implicit',
+  localUpdateWallClockTime: ISODate('2025-10-28T08:01:17.343Z'),
+  ok: 1,
+  '$clusterTime': {
+    clusterTime: Timestamp({ t: 1761638477, i: 2 }),
+    signature: {
+      hash: Binary.createFromBase64('AAAAAAAAAAAAAAAAAAAAAAAAAAA=', 0),
+      keyId: Long('0')
+    }
+  },
+  operationTime: Timestamp({ t: 1761638477, i: 2 })
+}
+RS1 [direct: primary] Restaurants> rs.addArb("localhost:30000");
+{
+  ok: 1,
+  '$clusterTime': {
+    clusterTime: Timestamp({ t: 1761638522, i: 1 }),
+    signature: {
+      hash: Binary.createFromBase64('AAAAAAAAAAAAAAAAAAAAAAAAAAA=', 0),
+      keyId: Long('0')
+    }
+  },
+  operationTime: Timestamp({ t: 1761638522, i: 1 })
+}
+RS1 [direct: primary] Restaurants> db.restaurant.count();
+0
+RS1 [direct: primary] Restaurants> show collections
+
+RS1 [direct: primary] Restaurants> use Restaurants
+already on db Restaurants
+RS1 [direct: primary] Restaurants> use Restaurant
+switched to db Restaurant
+RS1 [direct: primary] Restaurant> db.restaurant.count()
+0
+RS1 [direct: primary] Restaurant> db.restaurants.count()
+0
+RS1 [direct: primary] Restaurant> use restaurants
+switched to db restaurants
+RS1 [direct: primary] restaurants> db.restaurants.count()
+0
+RS1 [direct: primary] restaurants> show dbs
+admin   112.00 KiB
+config  244.00 KiB
+local   400.00 KiB
+RS1 [direct: primary] restaurants> use Restaurants
+switched to db Restaurants
+RS1 [direct: primary] Restaurants>
+(To exit, press Ctrl+C again or Ctrl+D or type .exit)
+RS1 [direct: primary] Restaurants> show collections
+
+RS1 [direct: primary] Restaurants> use restaurants
+switched to db restaurants
+RS1 [direct: primary] restaurants>
